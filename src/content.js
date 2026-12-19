@@ -41,8 +41,8 @@ export const STATS = [
 
 export const JOURNEY = [
   { year: '2022', role: 'B.Sc Computer Science', place: 'Sri Ramakrishna Mission Vidyalaya College', note: '2022 — 2025 · College of Arts and Science' },
-  { year: '2025', role: 'MERN Stack Developer Certification', place: 'KGiSL Micro College', note: 'June 2025 — Dec 2025 · Full Stack Web Engineering' },
-  { year: '2026', role: 'FullStack Developer', place: 'Xorticantechlogic & Xplore Intellects', note: '2026 — Present · Client apps, CRM platforms & modern UI' },
+  { year: '2025', role: 'MERN Stack Developer Certification', place: 'KGiSL Micro College', note: 'May 2025 — Nov 2025 · Full Stack Web Engineering' },
+  { year: '2026', role: 'FullStack Developer', place: 'Xorticantechlogic', note: 'Nov 2025 — Dec 2026 · Client apps, CRM platforms & modern UI' },
 ];
 
 export const CERTS = [
